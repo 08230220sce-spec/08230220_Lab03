@@ -709,7 +709,121 @@ a:focus {
   }
 
   body {
-    background: white;
+    background: rgb(37, 99, 104);
     color: black;
   }
+}
+
+/* Theme variables */
+:root {
+  --bg: #ffffff;
+  --text: #0b1220;
+  --muted: #6b7280;
+  --accent: #1f2937;
+  --card-bg: #f9fafb;
+  --btn-bg: #111827;
+  --btn-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --text: #e6eef8;
+  --muted: #9aa6b2;
+  --accent: #9fb4ff;
+  --card-bg: #071026;
+  --btn-bg: #e6eef8;
+  --btn-text: #0b1220;
+}
+
+/* Apply variables */
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background .25s ease, color .25s ease;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.08);
+  color: var(--text);
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* About read-more: hide extra content by default */
+.about-more.collapsed {
+  display: none;
+}
+
+/* optional button style */
+.read-more {
+  cursor: pointer;
+}
+
+/* If you used .about-more.collapsed earlier, keep this rule */
+.about-more.collapsed { display: none; }
+
+/* Read-more button */
+.read-more {
+  margin-top: 12px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ...existing code... */
+
+/* Theme variables */
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --card: #f9fafb;
+  --btn-bg: #111827;
+  --btn-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --text: #e6eef8;
+  --muted: #9aa6b2;
+  --card: #071026;
+  --btn-bg: #e6eef8;
+  --btn-text: #0b1220;
+}
+
+/* apply variables */
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background .2s ease, color .2s ease;
+}
+
+/* theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.08);
+  color: var(--text);
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* About read-more (keep collapsed by default) */
+.about-more.collapsed { display: none; }
+
+/* read-more button */
+.read-more {
+  margin-top: 12px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
 }
